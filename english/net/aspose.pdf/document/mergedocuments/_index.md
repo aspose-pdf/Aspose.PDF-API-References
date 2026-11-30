@@ -24,6 +24,7 @@ The merged document.
 
 ### See Also
 
+* class [MergeOptions](../../document.mergeoptions/)
 * class [Document](../)
 * namespace [Aspose.Pdf](../../../aspose.pdf/)
 * assembly [Aspose.PDF](../../../)
@@ -56,7 +57,7 @@ The merged document.
 
 ## MergeDocuments(MergeOptions, params string[]) {#mergedocuments_2}
 
-Merges documents.
+Merges pdf files.
 
 ```csharp
 public static Document MergeDocuments(MergeOptions mergeOptions, params string[] files)
@@ -73,7 +74,6 @@ The merged document.
 
 ### See Also
 
-* class [MergeOptions](../../document.mergeoptions/)
 * class [Document](../)
 * namespace [Aspose.Pdf](../../../aspose.pdf/)
 * assembly [Aspose.PDF](../../../)
