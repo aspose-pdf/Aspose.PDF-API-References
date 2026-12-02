@@ -3,6 +3,8 @@ title: Aspose.PDF - Powerful API for Document Processing & PDF Processing
 linktitle: Aspose.PDF Product Family
 additionalTitle: Aspose API References
 type: docs
+layout: family
+family: pdf
 weight: 10
 url: /
 description: Aspose.PDF is a powerful API for document processing and PDF processing. It allows developers to create, manipulate, and convert PDF documents programmatically.
