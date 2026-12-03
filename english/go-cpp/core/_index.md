@@ -31,6 +31,7 @@ url: /go-cpp/core/
 | [SetMetaInfo](./setmetainfo/) | Set meta information value of PDF-document.. |
 | [ClearMetaInfo](./clearmetainfo/) | Clear all meta information values of PDF-document.. |
 | [IsLinearized](./islinearized/) | Get a value indicating whether document is linearized. |
+| [GetFonts](./getfonts/) | Return list fonts' names from a PDF-document. |
 | [PageAdd](./pageadd/) | Add new page in PDF-document. |
 | [PageInsert](./pageinsert/) | Insert new page at the specified position in PDF-document. |
 | [PageDelete](./pagedelete/) | Delete specified page in PDF-document. |
