@@ -2,6 +2,10 @@
 title: Familia de productos Aspose.PDF
 additionalTitle: Referencias de la API de Aspose
 type: docs
+layout: family
+family: pdf
+family_translated: [net, cpp, javascript-cpp, nodejs-cpp, rust-cpp]
+family_english: ["net/aspose.pdf.lowcode"]
 weight: 10
 url: /es/
 keywords: "Aspose.PDF para .NET, Aspose PDF, Aspose API Reference."

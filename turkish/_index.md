@@ -2,6 +2,10 @@
 title: Aspose.PDF Ürün Ailesi
 additionalTitle: Aspose API Referansları
 type: docs
+layout: family
+family: pdf
+family_translated: [net, go-cpp, javascript-cpp, nodejs-cpp, rust-cpp]
+family_english: ["net/aspose.pdf.lowcode"]
 weight: 10
 url: /tr/
 keywords: "Aspose.PDF for .NET, Aspose PDF, Aspose API Referansı."
