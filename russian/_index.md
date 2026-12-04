@@ -2,6 +2,10 @@
 title: Семейство продуктов Aspose.PDF
 additionalTitle: Ссылки на API Aspose
 type: docs
+layout: family
+family: pdf
+family_translated: [net, cpp, java, javascript-cpp, nodejs-cpp, rust-cpp]
+family_english: ["java/com.aspose.pdf.artifacts.pagination", "net/aspose.pdf.lowcode"]
 weight: 10
 url: /ru/
 keywords: "Aspose.PDF for .NET, Aspose PDF, Aspose API Reference."
