@@ -30,6 +30,7 @@ url: /rust-cpp/core/
 | [set_meta_info](./set_meta_info/) | Set meta information value of PDF-document. |
 | [clear_meta_info](./clear_meta_info/) | Clear all meta information values of PDF-document. |
 | [is_linearized](./is_linearized/) | Get a value indicating whether document is linearized. |
+| [get_fonts](./get_fonts/) | Return list fonts' names from a PDF-document. |
 | [page_add](./page_add/) | Add new page in PDF-document. |
 | [page_insert](./page_insert/) | Insert new page at the specified position in PDF-document. |
 | [page_delete](./page_delete/) | Delete specified page in PDF-document. |

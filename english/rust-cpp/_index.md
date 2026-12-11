@@ -141,6 +141,7 @@ pub struct Document { /* private fields */ }
 | [set_meta_info](./core/set_meta_info/) | Set meta information value of PDF-document. |
 | [clear_meta_info](./core/clear_meta_info/) | Clear all meta information values of PDF-document. |
 | [is_linearized](./core/is_linearized/) | Get a value indicating whether document is linearized. |
+| [get_fonts](./core/get_fonts/) | Return list fonts' names from a PDF-document. |
 | [page_add](./core/page_add/) | Add new page in PDF-document. |
 | [page_insert](./core/page_insert/) | Insert new page at the specified position in PDF-document. |
 | [page_delete](./core/page_delete/) | Delete specified page in PDF-document. |
@@ -229,6 +230,30 @@ pub struct PdfSignStatus {
     /// status of signature
     #[serde(rename = "sign_status")]
     pub status: SignStatus,
+}
+```
+
+## PdfFont contains information about a font in PDF-document.
+```rust
+#[derive(Debug, Clone, PartialEq, Deserialize)]
+pub struct PdfFont {
+    /// BaseFont value of PDF font object (PostScript name)
+    pub base_font: String,
+
+    /// decoded font name in a readable form
+    pub decoded_font_name: String,
+
+    /// font name of the Font object
+    pub font_name: String,
+
+    /// indicates whether the font is installed in the system
+    pub is_accessible: bool,
+
+    /// indicates whether the font is embedded
+    pub is_embedded: bool,
+
+    /// indicates whether the font is a subset
+    pub is_subset: bool,
 }
 ```
 
