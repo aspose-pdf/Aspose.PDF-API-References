@@ -2,7 +2,7 @@
 title: Aspose::Pdf::LowCode::PdfToImage::Process method
 linktitle: Process
 second_title: Aspose.PDF for C++ API Reference
-description: 'Aspose::Pdf::LowCode::PdfToImage::Process method. Starts PdfToImageprocessing with the specified parameters in C++.'
+description: 'Aspose::Pdf::LowCode::PdfToImage::Process method. Starts PdfToImage processing with the specified parameters in C++.'
 type: docs
 weight: 200
 url: /cpp/aspose.pdf.lowcode/pdftoimage/process/
@@ -10,11 +10,7 @@ url: /cpp/aspose.pdf.lowcode/pdftoimage/process/
 ## PdfToImage::Process method
 
 
-Starts 
-[PdfToImage](../)
-
-
-processing with the specified parameters.
+Starts [PdfToImage](../) processing with the specified parameters.
 
 ```cpp
 System::SharedPtr<ResultContainer> Aspose::Pdf::LowCode::PdfToImage::Process(const System::SharedPtr<IPluginOptions> &pdfImageOptions) override

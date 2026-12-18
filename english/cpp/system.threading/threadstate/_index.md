@@ -4,7 +4,7 @@ linktitle: ThreadState
 second_title: Aspose.PDF for C++ API Reference
 description: 'System::Threading::ThreadState enum. State of the thread in C++.'
 type: docs
-weight: 2000
+weight: 2300
 url: /cpp/system.threading/threadstate/
 ---
 ## ThreadState enum

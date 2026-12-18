@@ -20,11 +20,7 @@ class Jpeg : public Aspose::Pdf::LowCode::PdfToImage
 
 | Method | Description |
 | --- | --- |
-| [Jpeg](./jpeg/)() | Creates a new instance of 
-[Jpeg](./)
-
-
-class. |
+| [Jpeg](./jpeg/)() | Creates a new instance of [Jpeg](./) class. |
 ## See Also
 
 * Class [PdfToImage](../pdftoimage/)

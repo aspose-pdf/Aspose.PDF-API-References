@@ -4,7 +4,7 @@ linktitle: DoTryFinally
 second_title: Aspose.PDF for C++ API Reference
 description: 'System::DoTryFinally method. The sigle function that emulates behavior of C#''s try[-catch]-finally statement. During translation of C#''s try[-catch]-finally statement with translator''s option finally_statement_as_lambda set to true, the statement is translated into the invocation of this method. This overload handles the case in which the return value of the function object that implements the try[-catch] part of the try[-catch]-finally statement is bool& in C++.'
 type: docs
-weight: 18100
+weight: 18200
 url: /cpp/system/dotryfinally/
 ---
 ## System::DoTryFinally(T\&&, F\&&) method

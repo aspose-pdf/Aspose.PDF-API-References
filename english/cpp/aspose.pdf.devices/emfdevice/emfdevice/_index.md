@@ -30,6 +30,11 @@ Initializes a new instance of the [EmfDevice](../) class.
 Aspose::Pdf::Devices::EmfDevice::EmfDevice(const System::SharedPtr<Aspose::Pdf::Devices::Resolution> &resolution)
 ```
 
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| resolution | const System::SharedPtr\<Aspose::Pdf::Devices::Resolution\>\& | [Resolution](../../resolution/) for the raster image written to emf, see [Resolution](../../resolution/) class. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

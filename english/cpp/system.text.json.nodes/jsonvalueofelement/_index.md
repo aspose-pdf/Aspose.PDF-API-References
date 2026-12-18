@@ -27,6 +27,7 @@ class JsonValueOfElement : public System::Text::Json::Nodes::JsonValue<JsonEleme
 | [JsonValueOfElement](./jsonvalueofelement/)(JsonElement, Nullable\<JsonNodeOptions\>) |  |
 | [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | [TryGetValue](./trygetvalue/)(TypeToConvert\&) |  |
+| [TryGetValueCore](./trygetvaluecore/)(const System::TypeInfo\&, void *) override | Type-erased accessor used by [GetValue<T>()](./getvalue/); overridden by value nodes. |
 | [WriteTo](./writeto/)(System::SharedPtr\<Utf8JsonWriter\>, System::SharedPtr\<JsonSerializerOptions\>) override |  |
 ## Fields
 

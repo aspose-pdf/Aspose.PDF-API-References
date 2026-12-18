@@ -4,7 +4,7 @@ linktitle: IsFileExtensionSafe
 second_title: Aspose.PDF for C++ API Reference
 description: 'Aspose::Pdf::FileChecker::IsFileExtensionSafe method. Checks file extensions in C++.'
 type: docs
-weight: 200
+weight: 300
 url: /cpp/aspose.pdf/filechecker/isfileextensionsafe/
 ---
 ## FileChecker::IsFileExtensionSafe method

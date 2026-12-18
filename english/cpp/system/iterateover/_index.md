@@ -4,7 +4,7 @@ linktitle: IterateOver
 second_title: Aspose.PDF for C++ API Reference
 description: 'System::IterateOver method. This function property wraps enumerable (or iterable) object so it can be used with range-based for loop This overload for Enumerable without begin(), end() methods with target type argument for (auto& value : IterateOver<SomeType>(enumerable)) in C++.'
 type: docs
-weight: 25000
+weight: 25100
 url: /cpp/system/iterateover/
 ---
 ## System::IterateOver(const Enumerable *) method

@@ -4,7 +4,7 @@ linktitle: XImageCollection
 second_title: Aspose.PDF for C++ API Reference
 description: 'Aspose::Pdf::XImageCollection class. Class representing XImage collection in C++.'
 type: docs
-weight: 19900
+weight: 19700
 url: /cpp/aspose.pdf/ximagecollection/
 ---
 ## XImageCollection class
@@ -43,7 +43,7 @@ class XImageCollection : public System::Collections::Generic::ICollection<System
 | [GetImageName](./getimagename/)(const System::SharedPtr\<Aspose::Pdf::XImage\>\&) | Returns name in images list which is key of the given image. |
 | [idx_get](./idx_get/)(int32_t) | Gets image from collection by its index. |
 | [idx_get](./idx_get/)(const System::String\&) | Gets image from collection by its name. |
-| [Remove](./remove/)(const System::SharedPtr\<Aspose::Pdf::XImage\>\&) override | Removes item from collection, throws NotImplementedException. |
+| [Remove](./remove/)(const System::SharedPtr\<Aspose::Pdf::XImage\>\&) override | Removes item from collection, throws [NotImplementedException](../). |
 | [Replace](./replace/)(int32_t, const System::SharedPtr\<System::IO::Stream\>\&) | Replace image in collection with another image. |
 | [Replace](./replace/)(int32_t, const System::SharedPtr\<System::IO::Stream\>\&, int32_t, bool) | Replace image in collection with another image. |
 | [Replace](./replace/)(int32_t, const System::SharedPtr\<System::IO::Stream\>\&, int32_t) | Replace image in collection with another image. |

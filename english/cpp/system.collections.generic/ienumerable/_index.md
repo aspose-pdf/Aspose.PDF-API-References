@@ -84,6 +84,8 @@ template<typename T>class IEnumerable : public virtual System::Object
 | [LINQ_SingleOrDefault](./linq_singleordefault/)(const Func\<T, bool\>\&) | Returns the single elemet of the sequence that satisfies a condition or default value if there are zero or more than one such elements. |
 | [LINQ_Skip](./linq_skip/)(int32_t) | Skip a specified number of contiguous elements from the start of a sequence and returns rest. |
 | [LINQ_Sum](./linq_sum/)() | Computes the sum of all elelments in the sequence. |
+| [LINQ_Sum](./linq_sum/)(const Func\<T, ResultType\>\&) | Computes the sum of all elelments in the sequence. |
+| [LINQ_Sum](./linq_sum/)(const Func\<Source, ResultType\>\&) |  |
 | [LINQ_Take](./linq_take/)(int32_t) | Returns a specified number of contiguous elements from the start of a sequence. |
 | [LINQ_ToArray](./linq_toarray/)() | Creates an array from a sequence. |
 | [LINQ_ToList](./linq_tolist/)() | Creates a [List<T>](../list/) from a sequence. |

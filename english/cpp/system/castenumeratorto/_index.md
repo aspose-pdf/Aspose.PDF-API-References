@@ -4,7 +4,7 @@ linktitle: CastEnumeratorTo
 second_title: Aspose.PDF for C++ API Reference
 description: 'System::CastEnumeratorTo method. Performs a type cast of the enumerator by explicitly casting the type of each element over which the source enumerator iterates in C++.'
 type: docs
-weight: 17100
+weight: 17200
 url: /cpp/system/castenumeratorto/
 ---
 ## System::CastEnumeratorTo method

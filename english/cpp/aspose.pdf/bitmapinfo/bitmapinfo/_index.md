@@ -2,7 +2,7 @@
 title: Aspose::Pdf::BitmapInfo::BitmapInfo constructor
 linktitle: BitmapInfo
 second_title: Aspose.PDF for C++ API Reference
-description: 'Aspose::Pdf::BitmapInfo::BitmapInfo constructor. Creates a new instance of the BitmapInfoclass in C++.'
+description: 'Aspose::Pdf::BitmapInfo::BitmapInfo constructor. Creates a new instance of the BitmapInfo class in C++.'
 type: docs
 weight: 100
 url: /cpp/aspose.pdf/bitmapinfo/bitmapinfo/
@@ -10,11 +10,7 @@ url: /cpp/aspose.pdf/bitmapinfo/bitmapinfo/
 ## BitmapInfo::BitmapInfo constructor
 
 
-Creates a new instance of the 
-[BitmapInfo](../)
-
-
-class.
+Creates a new instance of the [BitmapInfo](../) class.
 
 ```cpp
 Aspose::Pdf::BitmapInfo::BitmapInfo(const System::ArrayPtr<uint8_t> &pixelBytes, int32_t width, int32_t height, BitmapInfo::PixelFormat format)

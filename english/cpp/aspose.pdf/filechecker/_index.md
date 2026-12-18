@@ -21,6 +21,7 @@ class FileChecker
 | Method | Description |
 | --- | --- |
 | [FileChecker](./filechecker/)() |  |
+| static [IsContentHeadSafe](./iscontentheadsafe/)(const System::SharedPtr\<System::IO::Stream\>\&) | Checks the beginning of a forward-only stream (for example, a decoding stream) for dangerous content. Reads at most [ContentCheckLimit](../) bytes and does not use Length or Position, which such streams do not support. |
 | static [IsContentSafe](./iscontentsafe/)(const System::SharedPtr\<System::IO::Stream\>\&) | Checks the content of files to identify dangerous content. By checking the content, we do not allow adding dangerous content from a text file via stream. |
 | static [IsFileExtensionSafe](./isfileextensionsafe/)(const System::String\&) | Checks file extensions. |
 ## See Also

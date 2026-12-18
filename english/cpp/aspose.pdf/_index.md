@@ -183,7 +183,6 @@ The **[Aspose.Pdf](./)** is a root namespace for all classes of [Aspose.Pdf](./)
 | [Right](./right/) | Represents the right alignment settings for header and footer data. |
 | [Row](./row/) | Represents a row of the table. |
 | [Rows](./rows/) | Represents a rows collection of table. |
-| [RtfConverter](./rtfconverter/) | Converts RTF formatted documents into PDF. |
 | [RtfLoadOptions](./rtfloadoptions/) | Load options for RTF format. |
 | [SaveOptions](./saveoptions/) | [SaveOptions](./saveoptions/) type hold level of abstraction on individual save options. |
 | [SignaturesCompromiseDetector](./signaturescompromisedetector/) | Represents a class for checking compromising signatures of the document. |
@@ -201,7 +200,6 @@ The **[Aspose.Pdf](./)** is a root namespace for all classes of [Aspose.Pdf](./)
 | [TimestampSettings](./timestampsettings/) | Represents the ocsp settings using during signing process. |
 | [TocInfo](./tocinfo/) | Represents table of contents info. |
 | [ToUnicodeProcessingRules](./tounicodeprocessingrules/) | This class describes rules which can be used to solve Adobe Preflight error "Text cannot be mapped to Unicode". |
-| [TwipConverter](./twipconverter/) | Class, designed to convert RTF measurements into points. |
 | [TxtLoadOptions](./txtloadoptions/) | Load options for TXT to PDF conversion. |
 | [UnifiedSaveOptions](./unifiedsaveoptions/) | This class represents saving options for saving that uses unified conversion way (with unified internal document model). |
 | [WarningInfo](./warninginfo/) | Immutable object for encapsulating warning information. |

@@ -4,7 +4,7 @@ linktitle: ProcessWindowStyle
 second_title: Aspose.PDF for C++ API Reference
 description: 'System::Diagnostics::ProcessWindowStyle enum. Style of process window in C++.'
 type: docs
-weight: 900
+weight: 1000
 url: /cpp/system.diagnostics/processwindowstyle/
 ---
 ## ProcessWindowStyle enum

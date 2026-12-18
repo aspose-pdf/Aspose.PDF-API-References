@@ -2,8 +2,7 @@
 title: Aspose::Pdf::Text::CharInfoCollection::Add method
 linktitle: Add
 second_title: Aspose.PDF for C++ API Reference
-description: 'Aspose::Pdf::Text::CharInfoCollection::Add method. Collection is read-only, throws NotImplementedException
- in C++.'
+description: 'Aspose::Pdf::Text::CharInfoCollection::Add method. Collection is read-only, throws NotImplementedException in C++.'
 type: docs
 weight: 100
 url: /cpp/aspose.pdf.text/charinfocollection/add/
@@ -11,7 +10,7 @@ url: /cpp/aspose.pdf.text/charinfocollection/add/
 ## CharInfoCollection::Add method
 
 
-[Collection](../../../aspose.pdf/collection/) is read-only, throws NotImplementedException.
+[Collection](../../../aspose.pdf/collection/) is read-only, throws [NotImplementedException](../).
 
 ```cpp
 void Aspose::Pdf::Text::CharInfoCollection::Add(const System::SharedPtr<CharInfo> &item) override

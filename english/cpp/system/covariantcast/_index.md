@@ -4,7 +4,7 @@ linktitle: CovariantCast
 second_title: Aspose.PDF for C++ API Reference
 description: 'System::CovariantCast method. Performs covariant cast from some object to covariant interface which it implements in C++.'
 type: docs
-weight: 17700
+weight: 17800
 url: /cpp/system/covariantcast/
 ---
 ## System::CovariantCast method

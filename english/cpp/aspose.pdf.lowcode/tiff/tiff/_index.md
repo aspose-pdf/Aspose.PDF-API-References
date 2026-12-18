@@ -2,7 +2,7 @@
 title: Aspose::Pdf::LowCode::Tiff::Tiff constructor
 linktitle: Tiff
 second_title: Aspose.PDF for C++ API Reference
-description: 'Aspose::Pdf::LowCode::Tiff::Tiff constructor. Creates a new instance of Tiffclass in C++.'
+description: 'Aspose::Pdf::LowCode::Tiff::Tiff constructor. Creates a new instance of Tiff class in C++.'
 type: docs
 weight: 100
 url: /cpp/aspose.pdf.lowcode/tiff/tiff/
@@ -10,11 +10,7 @@ url: /cpp/aspose.pdf.lowcode/tiff/tiff/
 ## Tiff::Tiff constructor
 
 
-Creates a new instance of 
-[Tiff](../)
-
-
-class.
+Creates a new instance of [Tiff](../) class.
 
 ```cpp
 Aspose::Pdf::LowCode::Tiff::Tiff()

@@ -4,7 +4,7 @@ linktitle: Compare
 second_title: Aspose.PDF for C++ API Reference
 description: 'System::Compare method. Compares two floating point values in C++.'
 type: docs
-weight: 17300
+weight: 17400
 url: /cpp/system/compare/
 ---
 ## System::Compare(const TA\&, const TB\&) method

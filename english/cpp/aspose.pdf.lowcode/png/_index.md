@@ -20,11 +20,7 @@ class Png : public Aspose::Pdf::LowCode::PdfToImage
 
 | Method | Description |
 | --- | --- |
-| [Png](./png/)() | Creates a new instance of 
-[Png](./)
-
-
-class. |
+| [Png](./png/)() | Creates a new instance of [Png](./) class. |
 ## See Also
 
 * Class [PdfToImage](../pdftoimage/)

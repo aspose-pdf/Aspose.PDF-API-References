@@ -30,6 +30,11 @@ Initializes a new instance of the [JpegDevice](../) class.
 Aspose::Pdf::Devices::JpegDevice::JpegDevice(const System::SharedPtr<Aspose::Pdf::Devices::Resolution> &resolution)
 ```
 
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| resolution | const System::SharedPtr\<Aspose::Pdf::Devices::Resolution\>\& | [Resolution](../../resolution/) for the result image file, see [Resolution](../../resolution/) class. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

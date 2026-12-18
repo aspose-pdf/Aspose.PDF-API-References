@@ -4,7 +4,7 @@ linktitle: TraceLevel
 second_title: Aspose.PDF for C++ API Reference
 description: 'System::Diagnostics::TraceLevel enum. Specifies what messages to output for the System.Diagnostics.Debug, System.Diagnostics.Trace and System.Diagnostics.TraceSwitch classes in C++.'
 type: docs
-weight: 1100
+weight: 1200
 url: /cpp/system.diagnostics/tracelevel/
 ---
 ## TraceLevel enum

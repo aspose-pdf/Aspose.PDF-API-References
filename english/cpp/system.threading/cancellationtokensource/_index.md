@@ -4,7 +4,7 @@ linktitle: CancellationTokenSource
 second_title: Aspose.PDF for C++ API Reference
 description: 'System::Threading::CancellationTokenSource class. A cancellation token source that can be used to trigger cancellation notifications in C++.'
 type: docs
-weight: 400
+weight: 500
 url: /cpp/system.threading/cancellationtokensource/
 ---
 ## CancellationTokenSource class

@@ -2,8 +2,7 @@
 title: Aspose::Pdf::Forms::OptionCollection::Contains method
 linktitle: Contains
 second_title: Aspose.PDF for C++ API Reference
-description: 'Aspose::Pdf::Forms::OptionCollection::Contains method. Checks if item exists in collection, throws NotImplementedException
- in C++.'
+description: 'Aspose::Pdf::Forms::OptionCollection::Contains method. Checks if item exists in collection, throws NotImplementedException in C++.'
 type: docs
 weight: 300
 url: /cpp/aspose.pdf.forms/optioncollection/contains/
@@ -11,7 +10,7 @@ url: /cpp/aspose.pdf.forms/optioncollection/contains/
 ## OptionCollection::Contains method
 
 
-Checks if item exists in collection, throws NotImplementedException.
+Checks if item exists in collection, throws [NotImplementedException](../).
 
 ```cpp
 bool Aspose::Pdf::Forms::OptionCollection::Contains(const System::SharedPtr<Option> &item) const override
@@ -24,7 +23,7 @@ bool Aspose::Pdf::Forms::OptionCollection::Contains(const System::SharedPtr<Opti
 
 ### ReturnValue
 
-Throws NotImplementedException
+Throws [NotImplementedException](../)
 
 ## See Also
 

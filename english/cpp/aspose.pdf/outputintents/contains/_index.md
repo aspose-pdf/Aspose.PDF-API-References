@@ -28,7 +28,9 @@ bool Aspose::Pdf::OutputIntents::Contains(const System::SharedPtr<OutputIntent> 
 
 
 
-if *item*  is found in the collection; otherwise, **false**.
+if *item*  is found in the collection; otherwise, **false**
+
+. 
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

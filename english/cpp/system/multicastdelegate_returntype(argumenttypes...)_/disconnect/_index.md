@@ -113,3 +113,30 @@ A reference to the self
 * Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)
 * Library [Aspose.PDF for C++](../../../)
+## MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect(T\&&) method
+
+
+Removes the delegates of the specified temporary MulticastDelegate object from the delegate collection.
+
+```cpp
+template<class T,typename std::enable_if< std::is_same< T, MulticastDelegate >::value, int >::type> MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::disconnect(T &&other)
+```
+
+
+| Parameter | Description |
+| --- | --- |
+| T | Must be exactly MulticastDelegate (rvalue only); constrained so other callables still resolve to [disconnect(Callback)](./) |
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| other | T\&& | A temporary instance of the MulticastDelegate class to remove from the delegate collection |
+
+### ReturnValue
+
+A reference to the self
+
+## See Also
+
+* Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
+* Namespace [System](../../)
+* Library [Aspose.PDF for C++](../../../)

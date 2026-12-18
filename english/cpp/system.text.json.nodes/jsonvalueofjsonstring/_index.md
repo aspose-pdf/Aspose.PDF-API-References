@@ -24,6 +24,7 @@ class JsonValueOfJsonString : public System::Text::Json::Nodes::JsonValueBase
 | [GetValue](./getvalue/)() |  |
 | [JsonValueOfJsonString](./jsonvalueofjsonstring/)(ReadOnlyMemory\<uint8_t\>, Nullable\<JsonNodeOptions\>) |  |
 | [TryGetValue](./trygetvalue/)(T\&) |  |
+| [TryGetValueCore](./trygetvaluecore/)(const System::TypeInfo\&, void *) override | Type-erased accessor used by [GetValue<T>()](./getvalue/); overridden by value nodes. |
 | [WriteTo](./writeto/)(System::SharedPtr\<Utf8JsonWriter\>, System::SharedPtr\<JsonSerializerOptions\>) override |  |
 ## See Also
 

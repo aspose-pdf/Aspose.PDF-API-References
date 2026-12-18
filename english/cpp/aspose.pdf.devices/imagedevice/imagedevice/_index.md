@@ -30,6 +30,11 @@ Abstract initializer for [ImageDevice](../) descendants.
 Aspose::Pdf::Devices::ImageDevice::ImageDevice(const System::SharedPtr<Aspose::Pdf::Devices::Resolution> &resolution)
 ```
 
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| resolution | const System::SharedPtr\<Aspose::Pdf::Devices::Resolution\>\& | [Resolution](../../resolution/) for the result image file, see [Resolution](../../resolution/) class. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

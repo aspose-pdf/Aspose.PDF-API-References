@@ -4,7 +4,7 @@ linktitle: ParameterizedThreadStart
 second_title: Aspose.PDF for C++ API Reference
 description: 'System::Threading::ParameterizedThreadStart typedef. Thread function with single parameter in C++.'
 type: docs
-weight: 2100
+weight: 2400
 url: /cpp/system.threading/parameterizedthreadstart/
 ---
 ## ParameterizedThreadStart typedef

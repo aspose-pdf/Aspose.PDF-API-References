@@ -4,7 +4,7 @@ linktitle: AsCast
 second_title: Aspose.PDF for C++ API Reference
 description: 'System::AsCast method. Casts the source type to the result type using ''as'' operator cast. Used to cast between arrays in C++.'
 type: docs
-weight: 14900
+weight: 15000
 url: /cpp/system/ascast/
 ---
 ## System::AsCast(const Source\&) method

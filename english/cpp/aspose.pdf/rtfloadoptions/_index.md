@@ -4,7 +4,7 @@ linktitle: RtfLoadOptions
 second_title: Aspose.PDF for C++ API Reference
 description: 'Aspose::Pdf::RtfLoadOptions class. Load options for RTF format in C++.'
 type: docs
-weight: 17100
+weight: 17000
 url: /cpp/aspose.pdf/rtfloadoptions/
 ---
 ## RtfLoadOptions class

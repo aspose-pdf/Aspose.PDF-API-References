@@ -20,11 +20,7 @@ class Tiff : public Aspose::Pdf::LowCode::PdfToImage
 
 | Method | Description |
 | --- | --- |
-| [Tiff](./tiff/)() | Creates a new instance of 
-[Tiff](./)
-
-
-class. |
+| [Tiff](./tiff/)() | Creates a new instance of [Tiff](./) class. |
 ## See Also
 
 * Class [PdfToImage](../pdftoimage/)

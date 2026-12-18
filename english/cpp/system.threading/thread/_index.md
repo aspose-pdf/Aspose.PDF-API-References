@@ -4,7 +4,7 @@ linktitle: Thread
 second_title: Aspose.PDF for C++ API Reference
 description: 'System::Threading::Thread class. Thread implementation. Objects of this class should only be allocated using System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument in C++.'
 type: docs
-weight: 1200
+weight: 1500
 url: /cpp/system.threading/thread/
 ---
 ## Thread class
@@ -32,7 +32,7 @@ class Thread : public System::Object
 | [get_ThreadState](./get_threadstate/)() | Gets thread state. |
 | static [GetCurrentThreadId](./getcurrentthreadid/)() | Gets identifier of current thread. |
 | [GetHashCode](./gethashcode/)() const override |  |
-| [Interrupt](./interrupt/)() | Interrupt thread. Not implemented. |
+| [Interrupt](./interrupt/)() | Interrupts a thread that is in the WaitSleepJoin state. If the thread is currently in the Running state, the interrupt is recorded as pending and will be delivered on the next [Sleep()](./sleep/) call. Has no effect on a thread that has not yet been started or is already Stopped. Matches .NET behavior for the Running case. |
 | [Join](./join/)() | Joins managed thread. Performs unlimited waiting if required. |
 | [Join](./join/)(int) | Joins managed thread. Performs limited waiting. |
 | [Join](./join/)(TimeSpan) | Joins managed thread. Performs limited waiting. |

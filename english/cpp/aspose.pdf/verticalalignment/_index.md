@@ -4,7 +4,7 @@ linktitle: VerticalAlignment
 second_title: Aspose.PDF for C++ API Reference
 description: 'Aspose::Pdf::VerticalAlignment enum. Enumeration of possible vertical alignment values in C++.'
 type: docs
-weight: 27200
+weight: 27000
 url: /cpp/aspose.pdf/verticalalignment/
 ---
 ## VerticalAlignment enum

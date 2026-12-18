@@ -4,7 +4,7 @@ linktitle: Build
 second_title: Aspose.PDF for C++ API Reference
 description: 'System::Build method. Build an object with direct ownership in C++.'
 type: docs
-weight: 16400
+weight: 16500
 url: /cpp/system/build/
 ---
 ## System::Build method

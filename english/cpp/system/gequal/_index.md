@@ -4,7 +4,7 @@ linktitle: GEqual
 second_title: Aspose.PDF for C++ API Reference
 description: 'System::GEqual method. Implements ''>='' relative pattern translation in C++.'
 type: docs
-weight: 22200
+weight: 22300
 url: /cpp/system/gequal/
 ---
 ## System::GEqual method

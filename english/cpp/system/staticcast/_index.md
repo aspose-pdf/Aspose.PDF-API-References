@@ -4,7 +4,7 @@ linktitle: StaticCast
 second_title: Aspose.PDF for C++ API Reference
 description: 'System::StaticCast method. Performs static cast on Exception objects in C++.'
 type: docs
-weight: 44600
+weight: 44700
 url: /cpp/system/staticcast/
 ---
 ## System::StaticCast(const TFrom\&) method

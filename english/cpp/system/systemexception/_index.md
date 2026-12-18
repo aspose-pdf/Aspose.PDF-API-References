@@ -4,7 +4,7 @@ linktitle: SystemException
 second_title: Aspose.PDF for C++ API Reference
 description: 'How to use System::SystemException typedef in C++.'
 type: docs
-weight: 14500
+weight: 14600
 url: /cpp/system/systemexception/
 ---
 ## SystemException typedef

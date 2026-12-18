@@ -4,7 +4,7 @@ linktitle: ExplicitCast
 second_title: Aspose.PDF for C++ API Reference
 description: 'System::ExplicitCast method. Casts the source type to the result type using explicit cast. Used for casting between arrays in C++.'
 type: docs
-weight: 20100
+weight: 20200
 url: /cpp/system/explicitcast/
 ---
 ## System::ExplicitCast(const Source\&) method

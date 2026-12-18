@@ -60,6 +60,29 @@ System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(const
 * Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)
 * Library [Aspose.PDF for C++](../../../)
+## MulticastDelegate< ReturnType(ArgumentTypes...)>::MulticastDelegate(F\&&) method
+
+
+Constructs an instance and puts the specified callable to the delegates collection. Accepts lambdas, functors, and any callable convertible to std::function<ReturnType(ArgumentTypes...)>.
+
+```cpp
+template<class F,typename std::enable_if< !std::is_same< typename std::decay< F >::type, MulticastDelegate >::value &&!std::is_convertible< typename std::decay< F >::type, MulticastDelegate >::value &&!std::is_same< typename std::decay< F >::type, std::nullptr_t >::value &&std::is_convertible< decltype(std::declval< typename std::decay< F >::type & >()(std::declval< ArgumentTypes >()...)), ReturnType >::value,int,::type> System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(F &&arg)
+```
+
+
+| Parameter | Description |
+| --- | --- |
+| F | The type of the callable; it must be invocable with the delegate's argument list and return a value convertible to the delegate's return type. |
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg | F\&& | A callable to put to the delegate collection |
+
+## See Also
+
+* Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
+* Namespace [System](../../)
+* Library [Aspose.PDF for C++](../../../)
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::MulticastDelegate(MulticastDelegate\&&) method
 
 

@@ -4,7 +4,7 @@ linktitle: ThreadStart
 second_title: Aspose.PDF for C++ API Reference
 description: 'System::Threading::ThreadStart typedef. Thread function with no parameters in C++.'
 type: docs
-weight: 2300
+weight: 2600
 url: /cpp/system.threading/threadstart/
 ---
 ## ThreadStart typedef
